@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <title>Santiago Aguirre - CONTACT PAGE</title>
+
+  <style>
+       body {
+  background: linear-gradient(135deg, #ffe0f7 0%, #ffb6e6 100%);
+    font-family:Georgia, 'Times New Roman', Times, serif;
+  color: #d72660;
+  min-height: 100vh;
+    }
+
+    .navbar {
+        background: linear-gradient(135deg, #f393b3 0%, #d72660 100%);
+        box-shadow: 0 4px 24px 0 rgba(122, 32, 77, 0.447);
+        }
+        .navbar-brand, .nav-link, .navbar-dark .navbar-nav .nav-link.active {
+            color: #fff !important;
+        }
+
+    .order-container {
+      background: #fff0fa;
+      border-radius: 10px; /* slightly rounded, more rectangular */
+      box-shadow: 0 4px 16px rgba(255, 105, 180, 0.1);
+      border: 2px solid #ffb6e6;
+      height: 400px; /* rectangular look */
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .order-container:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 20px rgba(255, 105, 180, 0.2);
+    }
+
+    h2 {
+      font-weight: 600;
+      color: #d72660;
+    }
+
+    .btn-primary {
+      background-color: #d72660;
+      border: none;
+    }
+
+    .btn-primary:hover {
+      background-color: #f05b91;
+    }
+    h1{
+     background-color:#f05b91; 
+     color: antiquewhite;
+      max-width: 1000px;
+      max-height: 1200px;
+      margin: auto;
+      border-radius: 10px;
+      padding: 40px;
+      box-shadow: 0 4px 16px rgba(255, 105, 180, 0.1); 
+    }
+  </style>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg" style="min-height:100px;">
+        <div class="container">
+            <a class="navbar-brand" href="index.html"><i class="fas fa-coffee me-2"></i>Santiago Aguirre</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="ordering_form.html">Order Now</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact_us.html">Contact Us</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <div class="container my-5">
+    <div class="row justify-content-center gx-3 gy-4">
+
+      <!-- CARD 1 -->
+      <div class="col-md-4">
+        <div class="card p-4 order-container d-flex flex-column align-items-center justify-content-between" style="height: 480px;">
+          <div class="text-center">
+            <i class="fa-solid fa-envelope fa-3x mb-3" style="color: #d72660;"></i>
+            <h2 class="text-center mb-4">Contact Us</h2>
+          </div>
+          <form class="w-100">
+            <div class="mb-3">
+              <label for="name1" class="form-label">Name</label>
+              <input type="text" class="form-control" id="name1" placeholder="Your Name">
+            </div>
+            <div class="mb-3">
+              <label for="email1" class="form-label">Email</label>
+              <input type="email" class="form-control" id="email1" placeholder="Your Email">
+            </div>
+            <div class="mb-3">
+              <label for="message1" class="form-label">Message</label>
+              <textarea class="form-control" id="message1" rows="1" placeholder="Your Message"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary w-100 mt-2">Send</button>
+          </form>
+        </div>
+      </div>
+
+      <!-- CARD 2 -->
+      <div class="col-md-4">
+        <div class="card p-4 order-container d-flex flex-column align-items-center justify-content-center text-center" style="height: 480px;">
+          <i class="fa-solid fa-phone fa-3x mb-3" style="color: #d72660;"></i>
+          <h2 class="mb-4">Phone Number</h2>
+          <p style="font-size: 1.3rem;"> Main: +63 613 345 1201 </p>
+           <p style="font-size: 1.3rem;"> Home Telephone: +63 989 329</p>
+        </div>
+      </div>
+
+      <!-- CARD 3 -->
+      <div class="col-md-4">
+        <div class="card p-4 order-container d-flex flex-column align-items-center justify-content-center text-center" style="height: 480px;">
+          <i class="fa-solid fa-location-dot fa-3x mb-3" style="color: #d72660;"></i>
+          <h2 class="mb-4">Location</h2>
+          <p style="font-size: 1.3rem;"> Main Branch: Wisteria Lane, Fairview</p>
+          <p style="font-size: 1.3rem;"> Other Branches: 2311 North Los Robles Avenue, Pasadena, CA <br> 31 Spooner Street, Quahog, RI </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

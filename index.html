@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+  <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <title>Santiago Aguirre - MENU</title>
+
+  <style>
+    body {
+  background: linear-gradient(135deg, #ffe0f7 0%, #ffb6e6 100%);
+    font-family:Georgia, 'Times New Roman', Times, serif;
+  color: #d72660;
+  min-height: 100vh;
+    }
+
+    .navbar {
+        background: linear-gradient(135deg, #f393b3 0%, #d72660 100%);
+        box-shadow: 0 4px 24px 0 rgba(122, 32, 77, 0.447);
+        }
+        .navbar-brand, .nav-link, .navbar-dark .navbar-nav .nav-link.active {
+            color: #fff !important;
+        }
+        .order-container {
+            background: #fff0fa;
+            border-radius: 20px;
+            box-shadow: 0 4px 24px 0 rgba(255, 105, 180, 0.15);
+            border: 2px solid #ffb6e6;
+        }
+
+    .menu-card {
+      margin-top: 20px;
+      padding-top: 10px;
+      background: #fff0fa;
+      border-radius: 15px;
+      overflow: hidden;
+      border: 2px solid #dd6fb6
+    }
+
+    table {
+      background: #fff;
+      border-radius: 12px;
+      overflow: hidden;
+    }
+
+    thead {
+      background: #ffb6e6;
+      color: white;
+    }
+
+    .price {
+      font-weight: bold;
+      color: #d72660;
+    }
+
+    .opening-hours {
+      margin-top: 15px;
+      padding: 10px;
+      max-height: 150px;
+      max-width: 120%;
+      background: linear-gradient(135deg, #ffe0f7 0%, #ffb6e6 100%);
+      border: 1px solid #dd6fb6;
+      border-radius: 12px;
+      box-shadow: 0 4px 16px rgba(255, 105, 180, 0.1);
+      text-align: center;
+      font-weight: 500;
+      color: #d72660;
+    }
+
+    .badge {
+      font-size: 1rem;
+      background: linear-gradient(135deg, #ffe0f7 0%, #ffb6e6 100%);
+      border: 1px solid #dd6fb6;
+      border-radius: 12px;
+      box-shadow: 0 4px 16px rgba(255, 105, 180, 0.1);
+      text-align: center;
+      font-weight: 500;
+      color: #d72660;
+    }
+    .header {
+  margin-top: 15px;
+  text-align: center;
+  background-color: white;
+  border-radius: 12px;
+  padding-top: 10px;
+  font-family:Georgia, 'Times New Roman', Times, serif;
+    }
+    .restaurant-icon {
+      font-size: 50px;
+      color: #db4376;
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg" style="min-height:100px;">
+        <div class="container">
+            <a class="navbar-brand" href="index.html"><i class="fas fa-coffee me-2"></i>Santiago Aguirre</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="ordering_form.html">Order Now</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact_us.html">Contact Us</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+  <div class="container">
+    <div class="header text-center">
+      <i class="fas fa-utensils restaurant-icon"></i>
+      <div id="name1" class="display-4 fw-bold"></div>
+      <div id="owner" class="fs-5 mt-2"></div>
+      <div id="since" class="fs-6"></div>
+    </div>
+
+    <div class="menu-card">
+      <table class="table table-hover">
+        <thead>
+          <tr>
+            <th id="heading1" colspan="2"></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Product Name</td>
+            <td>Price (₱)</td>
+          </tr>
+          <tr>
+            <td id="prod1"></td>
+            <td id="price1" class="price"></td>
+          </tr>
+          <tr>
+            <td id="prod2"></td>
+            <td id="price2" class="price"></td>
+          </tr>
+          <tr>
+            <td id="prod3"></td>
+            <td id="price3" class="price"></td>
+          </tr>
+          <tr>
+            <td id="prod4"></td>
+            <td id="price4" class="price"></td>
+          </tr>
+          <tr>
+            <td id="prod5"></td>
+            <td id="price5" class="price"></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="opening-hours">
+      <i class="fas fa-clock me-2"></i>
+      <span id="openingHours"></span>
+    </div>
+
+    <div class="text-center mt-4">
+      <span id="orderType" class="badge"></span>
+    </div>
+  </div>
+
+  <script type="py" src="main.py"></script>
+</body>
+</html>
